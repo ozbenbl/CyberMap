@@ -1,10 +1,11 @@
+import { apiUrl } from './api/config'
 import { useEffect, useMemo, useState } from 'react'
 import SyncStatusCard from './features/sync/SyncStatusCard'
 import AdvancedThreats from './AdvancedThreats'
 
 type CVE = { cve_id:string; vendor_project:string; product:string; vulnerability_name:string; short_description:string; required_action:string; date_added:string; due_date:string; ransomware_campaign_use:string|null; cwes:string[]; source:string }
 type ApiResult = { total:number; items:CVE[] }
-const api = async (url:string) => { const r=await fetch(url); if(!r.ok) throw new Error('API yanıt vermedi'); return r.json() }
+const api = async (url:string) => { const r=await fetch(apiUrl(url)); if(!r.ok) throw new Error('API yanıt vermedi'); return r.json() }
 const date = (v:string) => new Date(v+'T12:00:00').toLocaleDateString('tr-TR')
 
 export default function App() {

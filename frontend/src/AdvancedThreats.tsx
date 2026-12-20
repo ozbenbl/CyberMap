@@ -1,3 +1,4 @@
+import { apiUrl } from './api/config'
 
 import { useEffect, useMemo, useState } from 'react'
 
@@ -38,9 +39,9 @@ export default function AdvancedThreats() {
 
   useEffect(() => {
     Promise.all([
-      fetch('/api/vulnerabilities/trends').then(r => r.json()),
-      fetch('/api/vulnerabilities?limit=500').then(r => r.json()),
-      fetch('/api/vulnerabilities/stats').then(r => r.json())
+      fetch(apiUrl('/api/vulnerabilities/trends')).then(r => r.json()),
+      fetch(apiUrl('/api/vulnerabilities?limit=500')).then(r => r.json()),
+      fetch(apiUrl('/api/vulnerabilities/stats')).then(r => r.json())
     ]).then(([t, d, st]) => {
       setTrend(t)
       setItems(d.items || [])

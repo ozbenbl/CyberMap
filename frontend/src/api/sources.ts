@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { apiUrl } from './config'
 
 export interface SourceStatus {
   last_success_at: string | null
@@ -14,6 +15,6 @@ export interface SourceStatus {
 }
 
 export async function getSourceStatus(): Promise<SourceStatus> {
-  const response = await axios.get<SourceStatus>('/api/sources/status', { timeout: 10_000 })
+  const response = await axios.get<SourceStatus>(apiUrl('/api/sources/status'), { timeout: 10_000 })
   return response.data
 }
