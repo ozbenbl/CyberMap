@@ -1,0 +1,22 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+sonuc.json
+
+# Local editor and backup files
+.DS_Store
+.idea/
+cybermap-tr/
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.before-*
+cybermap-logo.png.jpeg
+frontend/src/App.backup.tsx
+frontend/src/index.backup.css

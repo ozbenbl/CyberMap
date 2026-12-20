@@ -1,0 +1,1692 @@
+@import "tailwindcss";
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f4e9ed;background:#10070b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:radial-gradient(ellipse at 78% 0%,#32121d 0,transparent 42%),#10070b}.app-shell{min-height:100vh;display:flex}.sidebar{width:245px;flex-shrink:0;background:#100a18;border-right:1px solid #4b2633;display:flex;flex-direction:column;padding:25px 17px;min-height:100vh}.brand{display:flex;gap:12px;align-items:center;padding:5px 9px 32px}.brand-icon{display:grid;place-items:center;width:36px;height:36px;background:linear-gradient(135deg,#9B0C43,#71082f);color:#fff;font-size:26px;border-radius:10px;font-weight:900;box-shadow:0 0 20px #ed399855}.brand b{font-size:15px;letter-spacing:1px}.brand em{font-style:normal;color:#9B0C43}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#b9aab0;margin-top:4px}.sidebar nav{display:grid;gap:7px}.sidebar nav a{color:#b9aab0;text-decoration:none;padding:13px 12px;border-radius:8px;font-size:13px;border:1px solid transparent}.sidebar nav a.active{background:linear-gradient(100deg,#512033,#351521);color:#c66b89;border-color:#713047;box-shadow:inset 0 0 20px #9B0C430d}.sidebar-bottom{margin-top:auto;font-size:11px;color:#b9aab0;padding:15px 9px}.sidebar-bottom small{display:block;color:#6e5674;font-size:9px;letter-spacing:2px;margin-top:18px}.live-dot,.live-pill i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#45e6aa;margin-right:8px;box-shadow:0 0 10px #45e6aa66}.main{width:calc(100% - 245px);padding:30px clamp(20px,3vw,48px) 20px}.topbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #321c38;padding-bottom:24px}.eyebrow{font-size:9px;letter-spacing:2px;color:#b9aab0;font-weight:700}.topbar h1{font-size:25px;margin:8px 0 0;font-weight:600;letter-spacing:-.5px}.topbar h1 span{color:#9B0C43}.top-right{display:flex;align-items:center;gap:18px}.live-pill{font-size:10px;color:#58e5b2;border:1px solid #285e4a;background:#11261f;padding:8px 12px;border-radius:20px}.avatar{width:33px;height:33px;border-radius:9px;background:#3a1b28;color:#c66b89;display:grid;place-items:center;font-size:11px;font-weight:700}.welcome{display:flex;justify-content:space-between;align-items:center;padding:28px 0 22px}.welcome h2{font-size:20px;margin:0 0 7px;font-weight:600}.welcome h2 strong{color:#9B0C43}.welcome p{font-size:12px;color:#b9aab0;margin:0}.welcome-mark{color:#51245a;font-size:25px;font-weight:900;letter-spacing:3px;text-align:right}.welcome-mark span{color:#71082f}.welcome-mark small{display:block;font-size:8px;letter-spacing:3px;color:#b9aab0}.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat{position:relative;background:linear-gradient(135deg,#211017,#130d1d);border:1px solid #4b2633;border-radius:12px;padding:19px 18px;min-height:126px;box-shadow:inset 0 0 24px #9B0C4308}.stat label{display:block;color:#a68bac;font-size:9px;letter-spacing:1.5px;font-weight:700}.stat strong{display:block;font-size:29px;letter-spacing:-1px;margin:10px 0 4px}.stat span{font-size:10px;color:#b9aab0}.stat-icon{position:absolute;right:18px;top:16px;color:#9B0C43;font-size:20px}.stat-icon.orange{color:#c46cff}.stat-icon.red{color:#c66b89}.stat-icon.green{color:#48e3a5}.source-value{font-size:23px!important}.source-value span{color:#9B0C43;font-size:23px}.panel{background:linear-gradient(140deg,#1b0b12,#10070b);border:1px solid #4b2633;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 30px #9B0C4307}.map-dashboard{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;margin-top:18px}.map-panel{min-height:300px}.panel-head{display:flex;justify-content:space-between;align-items:center;padding:20px 20px 14px}.panel h3{font-size:14px;margin:6px 0 0;font-weight:600}.legend{font-size:10px;color:#c6b9be;display:flex;align-items:center;gap:7px}.legend i{width:8px;height:8px;border-radius:50%;display:inline-block}.legend .low{background:#40e3a6}.legend .mid{background:#ffb44c}.legend .high{background:#9B0C43}.turkey-map{position:relative;height:245px;margin:0 12px;overflow:hidden}.map-grid{position:absolute;inset:0;background-image:linear-gradient(#55234b33 1px,transparent 1px),linear-gradient(90deg,#55234b33 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}.turkey-map svg{width:100%;height:100%;position:relative}.turkey-shape{fill:url(#pinkMap);stroke:#9B0C43;stroke-width:2;filter:drop-shadow(0 0 12px #9B0C4366)}.map-points circle{fill:#c66b89;stroke:#9B0C43;stroke-width:5}.map-note{font-size:12px;fill:#c66b89;letter-spacing:2px}.map-caption{text-align:center;font-size:9px;color:#b9aab0;padding-bottom:10px}.map-side{padding:20px}.map-side h3{margin:8px 0}.map-side p{font-size:11px;color:#b9aab0}.critical-list{display:grid;gap:10px;margin-top:16px}.critical-list>div{border-left:3px solid #9B0C43;background:#29121b;padding:10px 12px;border-radius:5px}.critical-list b{display:block;color:#c66b89;font-size:11px}.critical-list span{display:block;color:#d8cbd0;font-size:10px;margin:5px 0}.critical-list em{font-style:normal;font-size:8px;color:#c66b89;letter-spacing:1px}.critical-empty{color:#aa94b2;font-size:11px}.content-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px;margin-top:18px}.panel-head .count{font-size:10px;color:#b9aab0;background:#32121d;padding:7px 9px;border-radius:5px}.search-row{margin:0 20px 15px;position:relative}.search-row input{width:100%;background:#10070b;border:1px solid #4a2a4d;border-radius:7px;padding:11px 35px 11px 12px;color:#f4e9ed;font-size:11px;outline:none}.search-row input:focus{border-color:#9B0C43;box-shadow:0 0 12px #9B0C4322}.search-row span{position:absolute;right:12px;top:8px;color:#b9aab0}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}th{font-size:9px;letter-spacing:1px;color:#b9aab0;background:#10070b;padding:12px 15px;border-top:1px solid #3a203d;border-bottom:1px solid #3a203d}td{padding:12px 15px;border-bottom:1px solid #291832;font-size:10px;color:#c6b9be}tbody tr{cursor:pointer}tbody tr:hover{background:#29121b}td b,td strong{font-size:11px;color:#f2e4f5}.cve{color:#c66b89!important;font-family:monospace}.due{color:#c66b89}.tag{font-size:8px;color:#b9aab0;border:1px solid #4a3150;padding:4px 6px;border-radius:4px}.tag.danger{color:#c66b89;border-color:#7a2a57;background:#35121f}td small{display:block;color:#b9aab0;font-size:9px;margin-top:5px;max-width:300px;overflow:hidden;text-overflow:ellipsis}.right-column{display:grid;align-content:start;gap:15px}.mini-panel{padding:20px}.mini-panel h3{margin:8px 0 15px}.mini-panel p{font-size:11px;line-height:1.7;color:#b9aab0}.mini-panel a{color:#9B0C43;font-size:10px;text-decoration:none}.mini-panel .rounded-xl{border:0!important;background:#10070b!important;padding:13px!important;box-shadow:none!important}.mini-panel .rounded-xl h2{font-size:11px!important}.mini-panel .rounded-xl dl{font-size:10px!important}.empty{padding:30px;text-align:center;color:#b9aab0;font-size:12px}.error{color:#c66b89;padding:0 20px;font-size:12px}footer{display:flex;justify-content:space-between;margin-top:25px;padding:18px 2px;border-top:1px solid #321c38;color:#805d8a;font-size:9px;letter-spacing:1px}footer span{letter-spacing:0}.modal-backdrop{position:fixed;inset:0;background:#08030dcc;display:grid;place-items:center;padding:20px;z-index:9}.modal{position:relative;background:#211017;border:1px solid #64152f;border-radius:12px;padding:28px;max-width:650px;width:100%;max-height:85vh;overflow:auto}.modal h2{color:#9B0C43;font-family:monospace}.modal p,.modal dd{color:#c6b9be;font-size:12px;line-height:1.7}.modal dl{display:grid;grid-template-columns:130px 1fr;gap:12px;font-size:11px}.modal dt{color:#b9aab0}.modal dd{margin:0}.close{position:absolute;right:15px;top:12px;background:none;border:0;color:#c6b9be;font-size:24px;cursor:pointer}@media(max-width:1100px){.content-grid,.map-dashboard{grid-template-columns:1fr}.right-column{grid-template-columns:1fr 1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.sidebar{width:58px;padding:15px 6px}.brand{padding:5px 4px 25px}.brand-icon{width:36px}.brand>div,.sidebar nav a:not(.active),.sidebar-bottom{display:none}.sidebar nav a.active{font-size:0;padding:13px 8px}.main{width:calc(100% - 58px);padding:18px 12px}.topbar h1{font-size:17px}.eyebrow{font-size:8px}.welcome-mark{display:none}.stats-grid{gap:8px}.stat{padding:14px 12px;min-height:112px}.stat strong{font-size:24px}.stat label{font-size:8px}.right-column{grid-template-columns:1fr}.top-right{gap:8px}.live-pill{font-size:8px;padding:6px 8px}footer{display:block}footer span{display:block;margin-top:7px}}
+
+/* Turkey interactive neon map */
+.real-map {
+  height: auto;
+  min-height: 300px;
+  margin: 0 12px;
+  overflow: visible;
+}
+
+.real-map svg {
+  width: 100%;
+  height: auto;
+  max-height: 480px;
+  display: block;
+  filter: drop-shadow(0 0 15px #ec2f8340);
+}
+
+.province {
+  fill: #29121b;
+  stroke: #9B0C43;
+  stroke-width: 1.15;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: fill .18s ease, stroke .18s ease, filter .18s ease;
+}
+
+.province:hover {
+  fill: #9B0C43;
+  stroke: #c66b89;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 5px #9B0C43);
+}
+
+.province-selected {
+  fill: #9B0C43;
+  stroke: #c66b89;
+}
+
+.map-selected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px;
+  margin: 0 auto;
+  font-size: 11px;
+  color: #c6b9be;
+  background: #1b0b12;
+  border: 1px solid #4b2633;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+.map-selected strong {
+  color: #9B0C43;
+}
+
+
+.province-label {
+  fill: #c66b89;
+  font-size: 10px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: #1b0b12;
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.province:hover + .province-label {
+  fill: #ffffff;
+}
+
+
+/* Threat analytics panel */
+.analytics-panel {
+  margin-bottom: 22px;
+  padding: 22px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.analytics-card {
+  position: relative;
+  padding: 20px;
+  min-height: 125px;
+  border: 1px solid #302027;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #1b0b12, #211017);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.analytics-card > span {
+  color: #c6b9be;
+  font-size: 12px;
+}
+
+.analytics-card strong {
+  font-size: 30px;
+  color: #f4e9ed;
+}
+
+.analytics-card small {
+  color: #b9aab0;
+  font-size: 11px;
+}
+
+.ransomware-card strong {
+  color: #c66b89;
+}
+
+.ratio-card strong {
+  color: #c66b89;
+}
+
+.ratio-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #302027;
+}
+
+.ratio-track div {
+  height: 100%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #9B0C43, #9B0C43);
+  transition: width .4s ease;
+}
+
+.analytics-note {
+  margin-top: 16px;
+  padding: 12px 15px;
+  border-left: 3px solid #9B0C43;
+  background: #160e20;
+  color: #b9aab0;
+  font-size: 12px;
+}
+
+.analytics-note b {
+  color: #c66b89;
+}
+
+@media (max-width: 900px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat {
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.stat:hover {
+  transform: translateY(-3px);
+  border-color: #9B0C43;
+  box-shadow: 0 0 20px #9B0C4322, inset 0 0 24px #9B0C4310;
+}
+
+.stat:focus-visible {
+  outline: 2px solid #9B0C43;
+  outline-offset: 3px;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a:focus-visible {
+  color: #9B0C43;
+  background: #9B0C4315;
+  border-color: #9B0C43;
+  outline: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+/* ===== CYBERMAP NEON DASHBOARD REDESIGN ===== */
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #f4e9ed;
+  background: #10070b;
+  --pink: #9B0C43;
+  --pink2: #9B0C43;
+  --purple: #9B0C43;
+  --panel: rgba(22, 15, 34, .94);
+  --border: rgba(255, 70, 167, .24);
+  --muted: #b9aab0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #10070b;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 85% 0%, rgba(160, 30, 105, .18), transparent 35%),
+    radial-gradient(ellipse at 10% 90%, rgba(102, 30, 155, .12), transparent 40%),
+    #10070b;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #1b0b12, #260d17 75%, #260c29);
+  border-right: 1px solid rgba(255, 57, 152, .3);
+  box-shadow: 8px 0 35px rgba(0,0,0,.25);
+}
+
+.brand {
+  padding-bottom: 28px;
+}
+
+.brand-icon {
+  color: white;
+  background: linear-gradient(145deg, #9B0C43, #781b37);
+  box-shadow: 0 0 25px #9B0C4355;
+  border-radius: 15px;
+}
+
+.brand em,
+.topbar h1 span,
+.welcome h2 strong {
+  color: var(--pink);
+}
+
+.sidebar nav a {
+  margin: 6px 0;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  color: #c6b9be;
+  padding: 13px 15px;
+  transition: .2s ease;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  color: white;
+  background: linear-gradient(100deg, #9B0C43, #641747);
+  border-color: #9B0C43;
+  box-shadow: 0 0 22px #9B0C4322;
+}
+
+.sidebar-bottom {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #211017;
+  padding: 16px;
+}
+
+.live-dot,
+.live-pill i {
+  background: #2de6a1;
+  box-shadow: 0 0 12px #2de6a1;
+}
+
+.main {
+  background: transparent;
+}
+
+.topbar {
+  border-bottom: 1px solid rgba(255,255,255,.04);
+}
+
+.topbar h1 {
+  font-size: clamp(25px, 3vw, 38px);
+  letter-spacing: -1.3px;
+}
+
+.eyebrow {
+  color: #9B0C43;
+  letter-spacing: 1.7px;
+}
+
+.live-pill {
+  background: #211017;
+  border: 1px solid rgba(255, 57, 152, .35);
+  border-radius: 30px;
+  padding: 9px 14px;
+  color: #e5dce0;
+}
+
+.avatar {
+  background: linear-gradient(135deg, #9B0C43, #9B0C43);
+  border: 1px solid #9B0C43;
+}
+
+.welcome {
+  background:
+    radial-gradient(ellipse at 90% 10%, rgba(255, 57, 152, .19), transparent 45%),
+    linear-gradient(110deg, #1b0b12, #211017 60%, #29121b);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 25px;
+  margin-bottom: 23px;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome h2 {
+  font-size: clamp(22px, 2.4vw, 32px);
+}
+
+.welcome-mark {
+  color: #f9d9ef;
+  text-shadow: 0 0 20px #9B0C43;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 23px;
+}
+
+.stat {
+  background:
+    linear-gradient(140deg, rgba(31, 21, 44, .98), rgba(43, 17, 42, .95));
+  border: 1px solid rgba(255, 57, 152, .28);
+  border-radius: 16px;
+  min-height: 140px;
+  padding: 20px;
+  box-shadow: inset 0 0 25px rgba(255,57,152,.025), 0 10px 28px #0003;
+  cursor: pointer;
+  transition: .22s ease;
+}
+
+.stat:hover {
+  transform: translateY(-4px);
+  border-color: #9B0C43;
+  box-shadow: 0 0 25px #9B0C4329;
+}
+
+.stat label {
+  color: #c6b9be;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.stat strong {
+  font-size: clamp(28px, 3vw, 39px);
+  margin: 12px 0 5px;
+  color: white;
+  text-shadow: 0 0 15px #9B0C4322;
+}
+
+.stat span {
+  color: #b9aab0;
+  font-size: 12px;
+}
+
+.stat-icon {
+  color: #9B0C43;
+  text-shadow: 0 0 15px #9B0C43;
+  background: #9B0C4315;
+  border: 1px solid #9B0C4333;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.stat-icon.orange {
+  color: #ffad55;
+}
+
+.stat-icon.red {
+  color: #c66b89;
+}
+
+.stat-icon.green {
+  color: #31e8ad;
+}
+
+.panel {
+  background: linear-gradient(145deg, #1b0b12, #211017);
+  border: 1px solid rgba(255, 57, 152, .2);
+  border-radius: 16px;
+  box-shadow: 0 10px 35px #0004, inset 0 0 25px #9B0C4305;
+}
+
+.panel-head {
+  border-bottom: 1px solid rgba(255,255,255,.045);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.panel h3 {
+  font-size: 19px;
+  color: #f4e9ed;
+}
+
+.map-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(280px, .85fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.map-panel {
+  min-width: 0;
+  padding: 20px;
+  background:
+    radial-gradient(ellipse at 50% 50%, #29121b 0%, #211017 50%, #10070b 100%);
+  overflow: hidden;
+}
+
+.map-side {
+  padding: 20px;
+}
+
+.legend {
+  color: #c6b9be;
+}
+
+.legend i {
+  box-shadow: 0 0 10px currentColor;
+}
+
+.critical-list > div {
+  border-bottom: 1px solid #ffffff0b;
+  padding: 14px 0;
+  border-left: 3px solid #9B0C43;
+  padding-left: 13px;
+  margin: 10px 0;
+}
+
+.critical-list b {
+  color: #9B0C43;
+}
+
+.critical-list span {
+  color: #c6b9be;
+}
+
+.critical-list em {
+  color: #9B0C43;
+  background: #9B0C431c;
+  border: 1px solid #9B0C4333;
+  border-radius: 20px;
+  padding: 4px 8px;
+}
+
+.analytics-panel {
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.analytics-card {
+  background: linear-gradient(140deg, #211017, #29121b);
+  border: 1px solid #9B0C4329;
+  border-radius: 13px;
+  padding: 20px;
+}
+
+.analytics-card strong {
+  display: block;
+  color: #9B0C43;
+  font-size: 32px;
+  margin: 12px 0;
+  text-shadow: 0 0 18px #9B0C4333;
+}
+
+.analytics-card span,
+.analytics-card small {
+  color: #c6b9be;
+}
+
+.ratio-track {
+  height: 8px;
+  background: #302027;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.ratio-track > div {
+  height: 100%;
+  background: linear-gradient(90deg, #9B0C43, #9B0C43);
+  box-shadow: 0 0 12px #9B0C43;
+}
+
+.analytics-note {
+  color: #c6b9be;
+  border: 1px solid #9B0C431c;
+  background: #9B0C430a;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 16px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, .8fr);
+  gap: 16px;
+}
+
+.content-grid > .panel,
+.right-column .panel {
+  padding: 20px;
+}
+
+.search-row input {
+  color: #fff;
+  background: #10070b;
+  border: 1px solid #9B0C432d;
+  border-radius: 10px;
+}
+
+.search-row input:focus {
+  outline: none;
+  border-color: #9B0C43;
+  box-shadow: 0 0 15px #9B0C4322;
+}
+
+table {
+  color: #d8cbd0;
+}
+
+thead {
+  background: #29121b;
+  color: #c66b89;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ffffff0b;
+  transition: background .2s;
+}
+
+tbody tr:hover {
+  background: #9B0C4312;
+  cursor: pointer;
+}
+
+.cve {
+  color: #9B0C43;
+}
+
+.tag.danger {
+  background: #9B0C431c;
+  border: 1px solid #9B0C4344;
+  color: #9B0C43;
+}
+
+.modal {
+  background: #211017;
+  border: 1px solid #9B0C43;
+  box-shadow: 0 0 50px #9B0C4333;
+}
+
+footer {
+  color: #b9aab0;
+  border-top: 1px solid #9B0C431a;
+  padding-top: 18px;
+  margin-top: 25px;
+}
+
+@media (max-width: 1150px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .map-dashboard,
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .stats-grid,
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .welcome {
+    padding: 18px;
+  }
+
+  .map-panel,
+  .map-side,
+  .analytics-panel,
+  .content-grid > .panel {
+    padding: 14px;
+  }
+
+  .sidebar nav a {
+    padding: 10px;
+  }
+}
+
+/* ORIGINAL CYBERMAP BACKGROUND ART */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.app-shell::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  top: 0;
+  right: 0;
+  width: min(78vw, 1250px);
+  height: 460px;
+  background-image: url("/images/globe-neon.webp");
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: contain;
+  opacity: .85;
+}
+
+.app-shell::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  bottom: 0;
+  left: 0;
+  width: 290px;
+  height: 390px;
+  background-image: url("/images/istanbul-neon.webp");
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  background-size: contain;
+  opacity: .85;
+}
+
+.sidebar,
+.main {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .app-shell::before {
+    width: 100vw;
+    opacity: .35;
+  }
+
+  .app-shell::after {
+    width: 180px;
+    height: 250px;
+    opacity: .3;
+  }
+}
+
+/* CYBERMAP CLEAN CINEMATIC BACKGROUND */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #10070b;
+}
+
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(9, 6, 17, .2),
+      rgba(9, 6, 17, .12) 50%,
+      rgba(9, 6, 17, .3)
+    ),
+    url("/images/cybermap-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.sidebar,
+.main {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.panel,
+.stat,
+.welcome {
+  background: rgba(22, 12, 31, .86);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+}
+
+@media (max-width: 800px) {
+  .app-shell::before {
+    background-position: 60% center;
+  }
+}
+
+/* FINAL BACKGROUND FIX: REMOVE OLD SCREENSHOT CROPS */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+  background: #10070b !important;
+}
+
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("/images/cybermap-background.png") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+  opacity: 1 !important;
+}
+
+/* Eski ekran görüntüsünden alınan İstanbul kart katmanını kaldır */
+.app-shell::after {
+  content: none !important;
+  display: none !important;
+  background-image: none !important;
+}
+
+/* Gerçek arayüz panelleri */
+.sidebar,
+.main {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.panel,
+.stat,
+.welcome {
+  background: rgba(18, 10, 29, .88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Gerçek veri kaynağı durum kartı */
+.sidebar-bottom {
+  background: rgba(20, 12, 30, .92);
+  border: 1px solid rgba(255, 60, 160, .35);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255, 50, 150, .12);
+}
+
+
+
+
+/* CYBERMAP - CLEAN RESPONSIVE LAYOUT */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #10070b;
+}
+
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(70, 10, 65, .2), transparent 45%),
+    #10070b;
+}
+
+/* Globe artwork */
+.app-shell::after {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  top: 0;
+  right: 0;
+  width: min(78vw, 1250px);
+  height: 520px;
+  background-image: url("/images/globe-art.webp");
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: contain;
+  opacity: .78;
+}
+
+/* Real app layout */
+.sidebar {
+  position: relative;
+  z-index: 2;
+  width: 245px;
+  flex: 0 0 245px;
+  min-height: 100vh;
+  background: rgba(12, 7, 20, .94);
+}
+
+.main {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  padding: 30px clamp(20px, 3vw, 48px) 20px;
+  background: transparent;
+}
+
+/* İstanbul dekorasyonu sidebar altına */
+.sidebar {
+  background-image:
+    linear-gradient(to bottom, rgba(12,7,20,.96) 15%, rgba(12,7,20,.45) 75%, rgba(12,7,20,.7)),
+    url("/images/istanbul-art.webp");
+  background-repeat: no-repeat;
+  background-position: center, bottom left;
+  background-size: cover, 100% auto;
+}
+
+/* Translucent dashboard panels */
+.panel,
+.stat,
+.welcome {
+  background-color: rgba(18, 10, 29, .90);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.sidebar-bottom {
+  position: relative;
+  z-index: 3;
+  background: rgba(17, 10, 27, .92);
+  border: 1px solid rgba(255, 60, 160, .3);
+  border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 58px;
+    flex: 0 0 58px;
+    background-size: cover, 220px auto;
+  }
+
+  .main {
+    width: auto;
+    min-width: 0;
+    padding: 18px 12px;
+  }
+
+  .app-shell::after {
+    width: 100vw;
+    height: 300px;
+    opacity: .35;
+  }
+}
+
+/* Turkey map sizing fix */
+.map-panel {
+  min-height: 0;
+}
+
+.turkey-map.real-map {
+  height: auto;
+  min-height: 0;
+  margin: 0 12px;
+  overflow: visible;
+}
+
+.turkey-map.real-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 900 / 520;
+}
+
+.province-label {
+  fill: #c66b89;
+  font-size: 11px;
+  paint-order: stroke;
+  stroke: #1b0b12;
+  stroke-width: 2px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.map-selected {
+  padding: 10px 14px;
+  color: #c6b9be;
+  font-size: 11px;
+}
+
+.map-selected strong {
+  color: #9B0C43;
+}
+
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* CYBERMAP - FINAL BACKGROUND ART POSITIONING */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+  background: #10070b;
+}
+
+/* Dünya görseli: üst sağ, oranı korunarak */
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(9, 6, 17, .35),
+      rgba(9, 6, 17, .12) 55%,
+      rgba(9, 6, 17, .30)
+    ),
+    url("/images/globe-art.webp");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center, top right;
+  background-size: cover, min(78vw, 1250px) auto;
+}
+
+/* İstanbul görseli: ekranın sol altı */
+.app-shell::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("/images/istanbul-art.webp");
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  background-size: 520px auto;
+  opacity: .72;
+}
+
+.sidebar,
+.main {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .app-shell::before {
+    background-position: center, top right;
+    background-size: cover, 100vw auto;
+  }
+
+  .app-shell::after {
+    background-size: 260px auto;
+    opacity: .35;
+  }
+}
+
+
+/* FULL SCREEN FIXED CYBERMAP BACKGROUND */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+  background: #10070b !important;
+  overflow: clip;
+}
+
+/* Dünya - tüm ekran */
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(9, 6, 17, .42), rgba(9, 6, 17, .42)),
+    url("/images/globe-art.webp");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center, center;
+  background-size: cover, cover;
+  opacity: 1;
+}
+
+/* İstanbul - tüm ekranın arka planında sabit */
+.app-shell::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(9, 6, 17, .55), rgba(9, 6, 17, .55)),
+    url("/images/istanbul-art.webp");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center, center;
+  background-size: cover, cover;
+  opacity: .32;
+}
+
+/* Arayüz arka plan görsellerinin önünde */
+.sidebar,
+.main {
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
+}
+
+/* İstanbul'un sidebar'a özel eski görselini kaldır */
+.sidebar {
+  background-image: none !important;
+}
+
+.panel,
+.stat,
+.welcome {
+  background: rgba(18, 10, 29, .88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+
+/* CYBERMAP - SABIT MENÜ VE HİZALI İÇERİK */
+
+.app-shell {
+  display: block;
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.sidebar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 245px !important;
+  height: 100vh;
+  min-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 100 !important;
+  flex: none !important;
+  scrollbar-width: thin;
+  scrollbar-color: #4b1429 transparent;
+}
+
+.main {
+  margin-left: 245px !important;
+  width: calc(100% - 245px) !important;
+  min-width: 0;
+  padding: 30px clamp(20px, 3vw, 48px) !important;
+}
+
+.main > section,
+.main > .stats-grid,
+.main > .content-grid,
+.main > .advanced-threats {
+  width: 100%;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.main section[id],
+.main div[id] {
+  scroll-margin-top: 24px;
+}
+
+/* Mobil görünüm */
+@media (max-width: 700px) {
+  .sidebar {
+    width: 58px !important;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .main {
+    margin-left: 58px !important;
+    width: calc(100% - 58px) !important;
+    padding: 18px 12px !important;
+  }
+
+  .sidebar nav a {
+    justify-content: center;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+}
+
+/* Menü kaydırılırken marka ve içerik alanı korunur */
+.sidebar .brand {
+  position: relative;
+}
+
+
+.theme-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid #713047;
+  background: linear-gradient(135deg, #3a1b28, #211017);
+  color: #c66b89;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: .2s;
+}
+.theme-toggle:hover {
+  border-color: #9B0C43;
+  box-shadow: 0 0 12px #9B0C4355;
+}
+html[data-theme="light"] body {
+  background: #f4e9ed;
+  color: #211017;
+}
+html[data-theme="light"] .sidebar {
+  background: #ffffff;
+  border-color: #e5dce0;
+}
+html[data-theme="light"] .main {
+  color: #211017;
+}
+html[data-theme="light"] .panel,
+html[data-theme="light"] .stat {
+  background: #ffffff;
+  border-color: #e5dce0;
+  color: #211017;
+}
+html[data-theme="light"] .topbar h1,
+html[data-theme="light"] .welcome h2,
+html[data-theme="light"] .panel h3 {
+  color: #211017;
+}
+html[data-theme="light"] .welcome p,
+html[data-theme="light"] .panel p,
+html[data-theme="light"] .stat span,
+html[data-theme="light"] .sidebar nav a {
+  color: #a99ca2;
+}
+html[data-theme="light"] th {
+  background: #e5dce0;
+  color: #a99ca2;
+}
+html[data-theme="light"] td {
+  color: #302027;
+  border-color: #e5dce0;
+}
+html[data-theme="light"] .search-row input {
+  background: #fff;
+  color: #211017;
+  border-color: #d8cbd0;
+}
+html[data-theme="light"] .modal {
+  background: #fff;
+  color: #211017;
+}
+
+/* CYBERMAP TR - FULL LIGHT THEME */
+html[data-theme="light"] body {
+  background: #f4e9ed !important;
+  color: #211017 !important;
+}
+html[data-theme="light"] .main {
+  background: transparent !important;
+  color: #211017 !important;
+}
+html[data-theme="light"] .topbar,
+html[data-theme="light"] footer {
+  border-color: #d8cbd0 !important;
+}
+html[data-theme="light"] .topbar h1,
+html[data-theme="light"] .welcome h2,
+html[data-theme="light"] .panel h3,
+html[data-theme="light"] .stat strong {
+  color: #211017 !important;
+}
+html[data-theme="light"] .welcome h2 strong,
+html[data-theme="light"] .source-value span {
+  color: #9B0C43 !important;
+}
+html[data-theme="light"] .welcome-mark {
+  color: #9B0C43 !important;
+}
+html[data-theme="light"] .welcome-mark span {
+  color: #9B0C43 !important;
+}
+html[data-theme="light"] .sidebar nav a.active {
+  background: linear-gradient(100deg,#d8aab9,#e5dce0) !important;
+  color: #9B0C43 !important;
+  border-color: #c66b89 !important;
+}
+html[data-theme="light"] .sidebar nav a {
+  color: #a99ca2 !important;
+}
+html[data-theme="light"] .stat,
+html[data-theme="light"] .panel,
+html[data-theme="light"] .analytics-card {
+  background: #fff !important;
+  border-color: #e5dce0 !important;
+  color: #211017 !important;
+  box-shadow: 0 3px 14px #4120500c !important;
+}
+html[data-theme="light"] .stat label,
+html[data-theme="light"] .analytics-card span,
+html[data-theme="light"] .analytics-card small,
+html[data-theme="light"] .eyebrow {
+  color: #b9aab0 !important;
+}
+html[data-theme="light"] .stat span,
+html[data-theme="light"] .panel p,
+html[data-theme="light"] .analytics-note,
+html[data-theme="light"] footer span {
+  color: #a99ca2 !important;
+}
+html[data-theme="light"] .critical-list > div {
+  background: #f4e9ed !important;
+  border-color: #9B0C43 !important;
+}
+html[data-theme="light"] .critical-list span {
+  color: #302027 !important;
+}
+html[data-theme="light"] th {
+  background: #e5dce0 !important;
+  color: #b9aab0 !important;
+}
+html[data-theme="light"] td {
+  background: #fff !important;
+  color: #302027 !important;
+  border-color: #e5dce0 !important;
+}
+html[data-theme="light"] tbody tr:hover td {
+  background: #f4e9ed !important;
+}
+html[data-theme="light"] .search-row input,
+html[data-theme="light"] .advanced-threats input,
+html[data-theme="light"] .advanced-threats select {
+  background: #fff !important;
+  color: #211017 !important;
+  border-color: #d8cbd0 !important;
+}
+html[data-theme="light"] .advanced-threats input::placeholder {
+  color: #b9aab0 !important;
+}
+html[data-theme="light"] .count {
+  background: #e5dce0 !important;
+  color: #b9aab0 !important;
+}
+html[data-theme="light"] .modal {
+  background: #fff !important;
+  color: #211017 !important;
+  border-color: #d8cbd0 !important;
+}
+html[data-theme="light"] .modal p,
+html[data-theme="light"] .modal dd {
+  color: #302027 !important;
+}
+html[data-theme="light"] .mini-panel a {
+  color: #9B0C43 !important;
+}
+html[data-theme="light"] .theme-toggle {
+  background: #fff !important;
+  color: #9B0C43 !important;
+}
+
+/* LIGHT THEME FINAL OVERRIDES */
+html[data-theme="light"],
+html[data-theme="light"] body,
+html[data-theme="light"] #root,
+html[data-theme="light"] .app-shell,
+html[data-theme="light"] .main {
+  background: #f4e9ed !important;
+  color: #211017 !important;
+}
+
+html[data-theme="light"] .topbar {
+  background: #f4e9ed !important;
+}
+
+html[data-theme="light"] .welcome {
+  background: #ffffff !important;
+  border: 1px solid #e5dce0 !important;
+  border-radius: 14px !important;
+  padding: 28px !important;
+  margin-bottom: 18px !important;
+}
+
+html[data-theme="light"] .welcome-mark {
+  color: #9B0C43 !important;
+}
+
+html[data-theme="light"] .stats-grid,
+html[data-theme="light"] .map-dashboard,
+html[data-theme="light"] .content-grid,
+html[data-theme="light"] .advanced-threats {
+  background: transparent !important;
+}
+
+html[data-theme="light"] .stat strong,
+html[data-theme="light"] .analytics-card strong {
+  color: #211017 !important;
+}
+
+html[data-theme="light"] .analytics-note {
+  background: #f4e9ed !important;
+  color: #a99ca2 !important;
+  border-color: #e5dce0 !important;
+}
+
+html[data-theme="light"] .critical-list > div {
+  background: #f4e9ed !important;
+  border-color: #9B0C43 !important;
+}
+
+html[data-theme="light"] .sidebar-bottom {
+  background: #f4e9ed !important;
+  border: 1px solid #e5dce0 !important;
+  border-radius: 10px !important;
+}
+
+html[data-theme="light"] .live-pill {
+  background: #e9f8f1 !important;
+  color: #187a58 !important;
+  border-color: #b9e5d1 !important;
+}
+
+html[data-theme="light"] .theme-toggle {
+  background: #ffffff !important;
+  color: #9B0C43 !important;
+}
+
+html[data-theme="light"] .right-column .panel {
+  background: #ffffff !important;
+}
+
+
+/* SyncStatusCard - Light Theme Fix */
+html[data-theme="light"] #source-health .rounded-xl {
+  background: #f4e9ed !important;
+  border-color: #e5dce0 !important;
+  color: #211017 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] #source-health .rounded-xl h2 {
+  color: #211017 !important;
+}
+
+html[data-theme="light"] #source-health .rounded-xl p {
+  color: #a99ca2 !important;
+}
+
+html[data-theme="light"] #source-health .rounded-xl dt {
+  color: #a99ca2 !important;
+}
+
+html[data-theme="light"] #source-health .rounded-xl dd {
+  color: #211017 !important;
+}
+
+html[data-theme="light"] #source-health .rounded-xl a {
+  color: #9B0C43 !important;
+}
+
+
+
+/* CYBERMAP BURGUNDY LOGO AND THEME */
+.welcome-mark {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: #9B0C43;
+  text-shadow: none;
+}
+.welcome-mark img {
+  display: block;
+  width: 175px;
+  max-height: 85px;
+  object-fit: contain;
+}
+html[data-theme="light"] .welcome-mark img {
+  filter: none;
+}
+.theme-toggle {
+  border-color: #713047;
+}
+
+
+/* CYBERMAP TR - sade arka plan ve belirgin bordo tema */
+.app-shell::before,
+.app-shell::after {
+  display: none !important;
+  content: none !important;
+  background-image: none !important;
+}
+
+.app-shell,
+.sidebar {
+  background-image: none !important;
+}
+
+body {
+  background: radial-gradient(ellipse at 78% 0%, #3b101f 0%, transparent 42%), #10070b !important;
+}
+
+.brand-icon {
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  border-radius: 11px !important;
+  background: linear-gradient(135deg, #9B0C43, #64152f) !important;
+  border: 1px solid #9B0C43 !important;
+  box-shadow: 0 0 15px #d936604d !important;
+}
+
+.brand-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.brand b {
+  color: #f8e8ed !important;
+}
+
+.brand small {
+  color: #c17b90 !important;
+}
+
+.brand em,
+.welcome h2 strong,
+.source-value span {
+  color: #c66b89 !important;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  color: #c66b89 !important;
+  background: linear-gradient(100deg, #64152f, #35121f) !important;
+  border-color: #9B0C43 !important;
+}
+
+.stat,
+.panel {
+  border-color: #713047 !important;
+}
+
+.stat-icon,
+.cve,
+.critical-list b,
+.critical-list em {
+  color: #c66b89 !important;
+}
+
+.theme-toggle {
+  border-color: #9B0C43 !important;
+}
+
+.welcome-mark {
+  display: none !important;
+}
+
+
+/* FINAL BRAND COLOR: #9B0C43 */
+:root {
+  --brand-burgundy: #9B0C43;
+  --brand-burgundy-light: #c66b89;
+  --brand-burgundy-dark: #71082f;
+}
+
+.brand-icon,
+.sidebar nav a.active,
+.sidebar nav a:hover,
+.theme-toggle,
+.search-row input:focus {
+  border-color: var(--brand-burgundy) !important;
+}
+
+.sidebar nav a.active {
+  color: #e5b7c6 !important;
+  background: linear-gradient(100deg, #4b1429, #29121b) !important;
+}
+
+.welcome h2 strong,
+.brand em,
+.stat-icon,
+.cve,
+.critical-list b,
+.critical-list em,
+.mini-panel a {
+  color: var(--brand-burgundy-light) !important;
+}
+
+.stat,
+.panel {
+  border-color: #542033 !important;
+}
+
+/* LIGHT THEME - READABILITY FIX */
+html[data-theme="light"] .sidebar nav a,
+html[data-theme="light"] .sidebar-bottom,
+html[data-theme="light"] .stat label,
+html[data-theme="light"] .analytics-card span,
+html[data-theme="light"] .analytics-card small,
+html[data-theme="light"] .eyebrow,
+html[data-theme="light"] .stat span,
+html[data-theme="light"] .panel p,
+html[data-theme="light"] .analytics-note,
+html[data-theme="light"] footer,
+html[data-theme="light"] footer span,
+html[data-theme="light"] th,
+html[data-theme="light"] .count,
+html[data-theme="light"] .advanced-threats input::placeholder,
+html[data-theme="light"] #source-health .rounded-xl p,
+html[data-theme="light"] #source-health .rounded-xl dt {
+  color: #49343d !important;
+}
+
+html[data-theme="light"] .sidebar nav a.active,
+html[data-theme="light"] .welcome h2 strong,
+html[data-theme="light"] .source-value span,
+html[data-theme="light"] .mini-panel a,
+html[data-theme="light"] .theme-toggle {
+  color: #9B0C43 !important;
+}
+
+
+/* CYBERMAP TR - FIXED BURGUNDY BACKGROUND (DARK THEME ONLY) */
+html:not([data-theme="light"]) body {
+  background: #10070b !important;
+}
+
+html:not([data-theme="light"]) .app-shell {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
+}
+
+html:not([data-theme="light"]) .app-shell::before {
+  display: block !important;
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background-image:
+    linear-gradient(rgba(16, 7, 11, 0.48), rgba(16, 7, 11, 0.62)),
+    url("/cybermap-background.png") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+html:not([data-theme="light"]) .sidebar,
+html:not([data-theme="light"]) .main {
+  position: relative;
+  z-index: 1;
+  background-color: transparent !important;
+}
+
+/* Açık temada arka plan görselini tamamen gizle */
+html[data-theme="light"] .app-shell::before {
+  display: none !important;
+  content: none !important;
+}
+
+
+/* CYBERMAP TR - FULL VIEWPORT BACKGROUND FIX */
+
+html:not([data-theme="light"]),
+html:not([data-theme="light"]) body,
+html:not([data-theme="light"]) #root {
+  min-height: 100%;
+  background-color: #10070b !important;
+}
+
+html:not([data-theme="light"]) body {
+  background-image:
+    linear-gradient(rgba(16, 7, 11, 0.48), rgba(16, 7, 11, 0.62)),
+    url("/cybermap-background.png") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+html:not([data-theme="light"]) .app-shell {
+  min-height: 100vh !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+
+html:not([data-theme="light"]) .app-shell::before,
+html:not([data-theme="light"]) .app-shell::after {
+  display: none !important;
+  content: none !important;
+}
+
+html:not([data-theme="light"]) .sidebar,
+html:not([data-theme="light"]) .main {
+  background: transparent !important;
+}
+
+html[data-theme="light"] body {
+  background-image: none !important;
+  background-color: #f4e9ed !important;
+}
+
+
+/* FINAL BACKGROUND - SINGLE FIXED VIEWPORT LAYER */
+
+html:not([data-theme="light"]) body {
+  position: relative !important;
+  isolation: isolate !important;
+  background: #10070b !important;
+}
+
+html:not([data-theme="light"]) body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(rgba(16, 7, 11, 0.42), rgba(16, 7, 11, 0.55)),
+    url("/cybermap-background.png") center center / cover no-repeat !important;
+}
+
+html:not([data-theme="light"]) #root,
+html:not([data-theme="light"]) .app-shell,
+html:not([data-theme="light"]) .main,
+html:not([data-theme="light"]) .sidebar {
+  background: transparent !important;
+}
+
+html:not([data-theme="light"]) .app-shell {
+  min-height: 100vh !important;
+  overflow: visible !important;
+}
+
+html[data-theme="light"] body::before {
+  display: none !important;
+  content: none !important;
+}
+
